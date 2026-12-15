@@ -51,17 +51,6 @@ const getImageUrl = (post: SitePost, content: ListingContent) => {
   return '/placeholder.svg?height=640&width=960'
 }
 
-const formatDate = (value?: string) => {
-  if (!value) return 'New'
-  const parsed = new Date(value)
-  if (Number.isNaN(parsed.getTime())) return 'New'
-  return parsed.toLocaleDateString('en-IN', {
-    month: 'short',
-    day: 'numeric',
-    year: 'numeric',
-  })
-}
-
 export function TaskPostCard({
   post,
   href,
@@ -104,9 +93,6 @@ export function TaskPostCard({
             <span className="inline-flex items-center gap-1 rounded-full border border-white/18 bg-[#0f1730]/75 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-[#9ee1f3] backdrop-blur">
               <Tag className="h-3.5 w-3.5" />
               {category}
-            </span>
-            <span className="rounded-full bg-white/88 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-[#111a2d]">
-              {formatDate(post.publishedAt)}
             </span>
           </div>
         </div>

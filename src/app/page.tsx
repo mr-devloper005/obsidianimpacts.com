@@ -58,17 +58,6 @@ function getPostImage(post?: SitePost | null) {
   return mediaUrl || contentImage || logo || '/placeholder.svg?height=900&width=1400'
 }
 
-function formatDate(value?: string) {
-  if (!value) return 'Fresh from the desk'
-  const parsed = new Date(value)
-  if (Number.isNaN(parsed.getTime())) return 'Fresh from the desk'
-  return parsed.toLocaleDateString('en-IN', {
-    month: 'long',
-    day: 'numeric',
-    year: 'numeric',
-  })
-}
-
 function EditorialHome({
   primaryTask,
   articlePosts,
@@ -142,7 +131,6 @@ function EditorialHome({
                         {lead.summary || 'A cover-story style entry point into the publication, with more room for narrative setup and visual tone.'}
                       </p>
                       <div className="mt-5 flex flex-wrap items-center gap-3 text-xs font-medium uppercase tracking-[0.22em] text-slate-300">
-                        <span>{formatDate(lead.publishedAt)}</span>
                         <span className="h-1 w-1 rounded-full bg-slate-400" />
                         <span>{siteContent.hero.focusLabel}</span>
                       </div>
