@@ -1,3 +1,4 @@
+import { LatestArticlesSection } from '@/components/seo/crawl-links'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { ArrowRight, Compass, FileText, LayoutGrid, MoveRight, Search, Sparkles } from 'lucide-react'
@@ -151,7 +152,7 @@ function EditorialHome({
                   <p className="text-xs font-semibold uppercase tracking-[0.28em] text-slate-300">From the desk</p>
                   <h2 className="mt-2 text-2xl font-semibold text-white">Inside this issue</h2>
                 </div>
-                <Link href="/articles" className="text-xs font-semibold uppercase tracking-[0.22em] text-[#9ee1f3] hover:text-white">
+                <Link href="/article" className="text-xs font-semibold uppercase tracking-[0.22em] text-[#9ee1f3] hover:text-white">
                   Archive
                 </Link>
               </div>
@@ -202,7 +203,7 @@ function EditorialHome({
                   <p className="text-[11px] font-semibold uppercase tracking-[0.24em] text-muted-foreground">{siteContent.hero.featureCardBadge}</p>
                   <h3 className="mt-3 text-2xl font-semibold tracking-[-0.04em] text-foreground">{siteContent.hero.featureCardTitle}</h3>
                 </div>
-                <Link href="/articles" className="inline-flex items-center gap-2 rounded-full border border-[rgba(45,56,87,0.12)] px-4 py-2 text-sm font-semibold text-foreground transition hover:bg-[rgba(32,45,76,0.05)]">
+                <Link href="/article" className="inline-flex items-center gap-2 rounded-full border border-[rgba(45,56,87,0.12)] px-4 py-2 text-sm font-semibold text-foreground transition hover:bg-[rgba(32,45,76,0.05)]">
                   Browse archive
                   <MoveRight className="h-4 w-4" />
                 </Link>
@@ -221,7 +222,7 @@ function EditorialHome({
             <p className="text-xs font-semibold uppercase tracking-[0.28em] text-muted-foreground">Latest dispatches</p>
             <h2 className="mt-3 text-4xl font-semibold tracking-[-0.05em] text-foreground">Fresh pieces from the journal archive.</h2>
           </div>
-          <Link href="/articles" className="text-sm font-semibold text-foreground transition hover:text-primary">
+          <Link href="/article" className="text-sm font-semibold text-foreground transition hover:text-primary">
             View all articles
           </Link>
         </div>
@@ -323,6 +324,7 @@ export default async function HomePage() {
         backgroundTasks={backgroundTasks}
         backgroundFeed={taskFeed.filter(({ task }) => backgroundTasks.some((item) => item.key === task.key))}
       />
+      <LatestArticlesSection />
       <Footer />
     </div>
   )

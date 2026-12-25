@@ -14,7 +14,7 @@ export const siteContent = {
       'A reading-first editorial site built around immersive article discovery, stronger narrative hierarchy, and supporting formats that stay out of the way.',
     primaryCta: {
       label: 'Open the journal',
-      href: '/articles',
+      href: '/article',
     },
     secondaryCta: {
       label: 'Search the archive',
@@ -53,7 +53,7 @@ export const siteContent = {
     ],
     primaryLink: {
       label: 'Browse latest essays',
-      href: '/articles',
+      href: '/article',
     },
     secondaryLink: {
       label: 'Search the archive',
@@ -67,7 +67,7 @@ export const siteContent = {
       'The public experience now centers essays and analysis, while every other task route remains available through search, related links, quieter footer navigation, and direct access.',
     primaryCta: {
       label: 'Read the archive',
-      href: '/articles',
+      href: '/article',
     },
     secondaryCta: {
       label: 'Search the site',
@@ -121,7 +121,7 @@ export const taskIntroCopy: Record<
       'The visual treatment is more utility-driven here so it does not borrow the same pacing or hierarchy as the editorial archive.',
     ],
     links: [
-      { label: 'Read articles', href: '/articles' },
+      { label: 'Read articles', href: '/article' },
       { label: 'Search the site', href: '/search' },
       { label: 'View profiles', href: '/profile' },
     ],
@@ -145,7 +145,7 @@ export const taskIntroCopy: Record<
       'Browse here when you need immediacy, then return to the journal for longer reading and fuller context.',
     ],
     links: [
-      { label: 'Read articles', href: '/articles' },
+      { label: 'Read articles', href: '/article' },
       { label: 'Open listings', href: '/listings' },
       { label: 'Search the site', href: '/search' },
     ],
@@ -158,7 +158,7 @@ export const taskIntroCopy: Record<
       'Use this area to browse visual context, then step back into related essays or supporting pages when you want deeper reading.',
     ],
     links: [
-      { label: 'Read articles', href: '/articles' },
+      { label: 'Read articles', href: '/article' },
       { label: 'Search the archive', href: '/search' },
       { label: 'View profiles', href: '/profile' },
     ],
@@ -171,7 +171,7 @@ export const taskIntroCopy: Record<
       'Browse profiles to understand authorship, identity, and related publishing context across the site.',
     ],
     links: [
-      { label: 'Read articles', href: '/articles' },
+      { label: 'Read articles', href: '/article' },
       { label: 'Browse images', href: '/images' },
       { label: 'Search the site', href: '/search' },
     ],
@@ -184,7 +184,7 @@ export const taskIntroCopy: Record<
       'Use it as a supporting layer for source material, reading trails, and collected references.',
     ],
     links: [
-      { label: 'Browse articles', href: '/articles' },
+      { label: 'Browse articles', href: '/article' },
       { label: 'Open documents', href: '/pdf' },
       { label: 'Search the site', href: '/search' },
     ],
@@ -197,7 +197,7 @@ export const taskIntroCopy: Record<
       'Open this section when you want reports, guides, or document-style resources tied to the wider site.',
     ],
     links: [
-      { label: 'Read articles', href: '/articles' },
+      { label: 'Read articles', href: '/article' },
       { label: 'Browse references', href: '/sbm' },
       { label: 'Search the site', href: '/search' },
     ],
@@ -210,7 +210,7 @@ export const taskIntroCopy: Record<
       'Use them as quick context points beside the deeper archive.',
     ],
     links: [
-      { label: 'Read articles', href: '/articles' },
+      { label: 'Read articles', href: '/article' },
       { label: 'Search the site', href: '/search' },
       { label: 'Open references', href: '/sbm' },
     ],
@@ -223,7 +223,7 @@ export const taskIntroCopy: Record<
       'Use comments as an extension of the article, not as a separate primary content lane.',
     ],
     links: [
-      { label: 'Explore articles', href: '/articles' },
+      { label: 'Explore articles', href: '/article' },
       { label: 'Search the archive', href: '/search' },
       { label: 'Browse profiles', href: '/profile' },
     ],
@@ -236,7 +236,7 @@ export const taskIntroCopy: Record<
       'Open this section for entity context, then continue into related stories or references as needed.',
     ],
     links: [
-      { label: 'Read articles', href: '/articles' },
+      { label: 'Read articles', href: '/article' },
       { label: 'View listings', href: '/listings' },
       { label: 'Search the site', href: '/search' },
     ],
